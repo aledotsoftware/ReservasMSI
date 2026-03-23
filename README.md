@@ -1,4 +1,4 @@
-# MSI Group Reservations - Arquitectura y Decisiones (Nivel Senior)
+# MSI Group Reservations - Arquitectura y Decisiones 
 
 ## Objetivo
 Este repositorio contiene la resolución de los puntos 3 y 4 del desafío técnico propuesto por MSI Group para el sistema de gestión de reservas, evaluando la "forma de resolver problemas y criterio de diseño".
